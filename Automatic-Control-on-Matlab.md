@@ -6,5 +6,4 @@ This is a collection of Matlab tutorials
 
 [Basic Laplace Transform](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/Basic_Laplace_Transform.html)
 
-[Basic Continuous Transfer Functions](http://htmlpreview.github.io/?
-https://github.com/ericksc/matlab_workshop/blob/master/control/Transfer_Function_conversion.html)
+[Basic Continuous Transfer Functions](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/Transfer_Function_conversion.html)
