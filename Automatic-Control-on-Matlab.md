@@ -8,4 +8,6 @@ This is a collection of Matlab tutorials
 
 [Basic Continuous Transfer Functions](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/Transfer_Function_conversion.html)
 
-[Solving constant coefficients Diferential equation based on Laplace Transform](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/ODE_solution_Laplace.html)
+[Solving Constant Coefficients Differential Equation based on Laplace Transform](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/ODE_solution_Laplace.html)
+
+[Solving Constant Coefficients Differential Equation with Dirac Input](http://htmlpreview.github.io/?https://github.com/ericksc/matlab_workshop/blob/master/control/ODE_with_dirac_solution_Laplace.html)
